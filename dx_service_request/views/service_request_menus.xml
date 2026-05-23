@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="menu_dx_service_root"
+              name="Service Requests"
+              sequence="50"
+              web_icon="dx_service_request,static/description/icon.png"/>
+
+    <menuitem id="menu_dx_service_request_list"
+              name="Requests"
+              parent="menu_dx_service_root"
+              action="action_dx_service_request"
+              sequence="10"/>
+
+</odoo>
